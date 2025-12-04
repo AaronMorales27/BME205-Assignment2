@@ -1,0 +1,6 @@
+gene_id	control_rep1.sorted	control_rep2.sorted	control_rep3.sorted	control_rep4.sorted	control_rep5.sorted	treatment_rep1.sorted	treatment_rep2.sorted	treatment_rep3.sorted	treatment_rep4.sorted	treatment_rep5.sorted
+gene0001	46	46	54	49	49	54	52	52	53	50
+gene0002	53	45	45	45	53	54	50	53	48	48
+gene0003	46	54	48	50	51	153	162	156	141	135
+gene0004	50	54	52	47	51	47	52	45	52	53
+gene0005	48	50	47	49	53	47	45	46	50	54

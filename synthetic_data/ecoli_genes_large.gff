@@ -1,0 +1,6 @@
+##gff-version 3
+chr1	RefSeq	gene	100	200	.	+	.	ID=gene0001
+chr1	RefSeq	gene	300	400	.	+	.	ID=gene0002
+chr1	RefSeq	gene	500	600	.	+	.	ID=gene0003
+chr1	RefSeq	gene	700	800	.	+	.	ID=gene0004
+chr1	RefSeq	gene	900	1000	.	+	.	ID=gene0005

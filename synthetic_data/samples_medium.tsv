@@ -1,0 +1,3 @@
+bam_path	sample_type
+data/control_medium.sorted.bam	control
+data/treatment_medium.sorted.bam	treatment

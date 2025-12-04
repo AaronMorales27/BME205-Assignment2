@@ -1,0 +1,11 @@
+bam_path	sample_type
+data/control_rep1.sorted.bam	control
+data/control_rep2.sorted.bam	control
+data/control_rep3.sorted.bam	control
+data/control_rep4.sorted.bam	control
+data/control_rep5.sorted.bam	control
+data/treatment_rep1.sorted.bam	treatment
+data/treatment_rep2.sorted.bam	treatment
+data/treatment_rep3.sorted.bam	treatment
+data/treatment_rep4.sorted.bam	treatment
+data/treatment_rep5.sorted.bam	treatment
